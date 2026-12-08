@@ -1,13 +1,21 @@
 #EXTM3U
-#EXTINF:-1 group-title="Film di prova",Big Buck Bunny (2008)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/bigbuckbunny.png" group-title="Film di prova",Big Buck Bunny (2008)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
-#EXTINF:-1 group-title="Film di prova",Elephants Dream (2006)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/elephantsdream.png" group-title="Film di prova",Elephants Dream (2006)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
-#EXTINF:-1 group-title="Film di prova",Sintel (2010)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/sintel.png" group-title="Film di prova",Sintel (2010)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
-#EXTINF:-1 group-title="Film di prova",Tears of Steel (2012)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/tearsofsteel.png" group-title="Film di prova",Tears of Steel (2012)
 https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
-#EXTINF:-1 group-title="Canali di prova",Canale di prova 1 (stream di test)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/openmovies.png" group-title="Serie di prova",Open Movies S01E01 Big Buck Bunny
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/openmovies.png" group-title="Serie di prova",Open Movies S01E02 Elephants Dream
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ElephantsDream.mp4
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/openmovies.png" group-title="Serie di prova",Open Movies S01E03 Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/openmovies.png" group-title="Serie di prova",Open Movies S01E04 Tears of Steel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/canale1.png" group-title="Canali di prova",Canale di prova 1
 https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
-#EXTINF:-1 group-title="Canali di prova",Canale di prova 2 (stream di test)
+#EXTINF:-1 tvg-logo="https://carinimrc.github.io/Tellivo/demo/canale2.png" group-title="Canali di prova",Canale di prova 2
 https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_fmp4/master.m3u8
